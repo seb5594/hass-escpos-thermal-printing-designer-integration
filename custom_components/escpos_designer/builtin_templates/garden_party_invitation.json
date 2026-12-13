@@ -1,0 +1,242 @@
+{
+  "name": {
+    "en": "Garden party invitation",
+    "de": "Einladung zur Gartenparty"
+  },
+  "description": {
+    "en": "Invite guests to an easygoing garden party with the details in one place.",
+    "de": "Lade zur Gartenparty ein und drucke alle wichtigen Angaben auf eine Karte."
+  },
+  "category": "fun",
+  "tags": [
+    "garden-party",
+    "summer",
+    "invitation",
+    "gartenparty",
+    "party"
+  ],
+  "variables": [
+    {
+      "key": "date",
+      "type": "text",
+      "label": {
+        "en": "Date",
+        "de": "Datum"
+      },
+      "default": {
+        "en": "Saturday, 12 June",
+        "de": "Samstag, 12. Juni"
+      }
+    },
+    {
+      "key": "time",
+      "type": "text",
+      "label": {
+        "en": "Time",
+        "de": "Uhrzeit"
+      },
+      "default": {
+        "en": "from 4 pm",
+        "de": "ab 16 Uhr"
+      }
+    },
+    {
+      "key": "place",
+      "type": "text",
+      "label": {
+        "en": "Place",
+        "de": "Ort"
+      },
+      "default": {
+        "en": "our garden",
+        "de": "unser Garten"
+      }
+    },
+    {
+      "key": "bring",
+      "type": "text",
+      "label": {
+        "en": "Bring along",
+        "de": "Mitbringen"
+      },
+      "default": {
+        "en": "your favorite drink",
+        "de": "dein Lieblingsgetränk"
+      }
+    }
+  ],
+  "document": {
+    "paper": {
+      "width": 384,
+      "height": null
+    },
+    "options": {
+      "margin": 12,
+      "feed": 2
+    },
+    "frame": {
+      "style": "rounded",
+      "thickness": 3,
+      "padding": 12
+    },
+    "elements": [
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "🌿 🍋",
+            "size": 52
+          }
+        ],
+        "align": "center"
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "You are invited!",
+            "font": "display",
+            "size": 32
+          }
+        ],
+        "align": "center",
+        "margin_top": 2
+      },
+      {
+        "type": "divider",
+        "style": "wave",
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.date }} · {{ vars.time }}",
+            "font": "display",
+            "size": 27,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "At {{ vars.place }}",
+            "font": "script",
+            "size": 30,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Bring {{ vars.bring }}",
+            "font": "handwriting",
+            "size": 25,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      }
+    ]
+  },
+  "documents": {
+    "de": {
+      "paper": {
+        "width": 384,
+        "height": null
+      },
+      "options": {
+        "margin": 12,
+        "feed": 2
+      },
+      "frame": {
+        "style": "rounded",
+        "thickness": 3,
+        "padding": 12
+      },
+      "elements": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "🌿 🍋",
+              "size": 52
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Du bist eingeladen!",
+              "font": "display",
+              "size": 32
+            }
+          ],
+          "align": "center",
+          "margin_top": 2
+        },
+        {
+          "type": "divider",
+          "style": "wave",
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.date }} · {{ vars.time }}",
+              "font": "display",
+              "size": 27,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Bei {{ vars.place }}",
+              "font": "script",
+              "size": 30,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Bring {{ vars.bring }} mit",
+              "font": "handwriting",
+              "size": 25,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        }
+      ]
+    }
+  }
+}

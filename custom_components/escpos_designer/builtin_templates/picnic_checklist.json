@@ -1,0 +1,224 @@
+{
+  "name": {
+    "en": "Picnic checklist",
+    "de": "Picknick-Checkliste"
+  },
+  "description": {
+    "en": "A ready-to-print checklist for packing a relaxed picnic.",
+    "de": "Eine druckfertige Checkliste für den nächsten entspannten Ausflug ins Grüne."
+  },
+  "category": "todo",
+  "tags": [
+    "picnic",
+    "checklist",
+    "outdoors",
+    "picknick",
+    "packing"
+  ],
+  "variables": [
+    {
+      "key": "date",
+      "type": "text",
+      "label": {
+        "en": "Date",
+        "de": "Datum"
+      },
+      "default": {
+        "en": "Saturday",
+        "de": "Samstag"
+      }
+    },
+    {
+      "key": "place",
+      "type": "text",
+      "label": {
+        "en": "Place",
+        "de": "Ort"
+      },
+      "default": {
+        "en": "by the lake",
+        "de": "am See"
+      }
+    }
+  ],
+  "document": {
+    "paper": {
+      "width": 384,
+      "height": null
+    },
+    "options": {
+      "margin": 12,
+      "feed": 2
+    },
+    "frame": {
+      "style": "ticket",
+      "thickness": 3,
+      "padding": 12
+    },
+    "elements": [
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "🧺 ☀️",
+            "size": 52
+          }
+        ],
+        "align": "center"
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Pack the picnic",
+            "font": "display",
+            "size": 32
+          }
+        ],
+        "align": "center",
+        "margin_top": 2
+      },
+      {
+        "type": "divider",
+        "style": "dotted",
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.date }} · {{ vars.place }}",
+            "font": "script",
+            "size": 26,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "list",
+        "style": "checkbox",
+        "size": 24,
+        "line_spacing": 1.55,
+        "align": "left",
+        "margin_top": 6,
+        "source": {
+          "kind": "static",
+          "items": [
+            {
+              "text": "Blanket"
+            },
+            {
+              "text": "Drinks"
+            },
+            {
+              "text": "Fruit and snacks"
+            },
+            {
+              "text": "Plates and napkins"
+            },
+            {
+              "text": "Sunscreen"
+            },
+            {
+              "text": "A bag for rubbish"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "documents": {
+    "de": {
+      "paper": {
+        "width": 384,
+        "height": null
+      },
+      "options": {
+        "margin": 12,
+        "feed": 2
+      },
+      "frame": {
+        "style": "ticket",
+        "thickness": 3,
+        "padding": 12
+      },
+      "elements": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "🧺 ☀️",
+              "size": 52
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Picknick einpacken",
+              "font": "display",
+              "size": 32
+            }
+          ],
+          "align": "center",
+          "margin_top": 2
+        },
+        {
+          "type": "divider",
+          "style": "dotted",
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.date }} · {{ vars.place }}",
+              "font": "script",
+              "size": 26,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "list",
+          "style": "checkbox",
+          "size": 24,
+          "line_spacing": 1.55,
+          "align": "left",
+          "margin_top": 6,
+          "source": {
+            "kind": "static",
+            "items": [
+              {
+                "text": "Decke"
+              },
+              {
+                "text": "Getränke"
+              },
+              {
+                "text": "Obst und Snacks"
+              },
+              {
+                "text": "Teller und Servietten"
+              },
+              {
+                "text": "Sonnencreme"
+              },
+              {
+                "text": "Müllbeutel"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
