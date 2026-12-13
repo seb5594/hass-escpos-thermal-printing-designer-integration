@@ -1,0 +1,230 @@
+{
+  "name": {
+    "en": "Father's Day card",
+    "de": "Vatertagskarte"
+  },
+  "description": {
+    "en": "A cheerful Father's Day card with your own message and signature.",
+    "de": "Eine fröhliche Vatertagskarte mit eigener Nachricht und Unterschrift."
+  },
+  "category": "fun",
+  "tags": [
+    "fathers-day",
+    "father",
+    "vatertag",
+    "family",
+    "card"
+  ],
+  "variables": [
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Name",
+        "de": "Name"
+      },
+      "default": {
+        "en": "Dad",
+        "de": "Papa"
+      }
+    },
+    {
+      "key": "message",
+      "type": "multiline",
+      "label": {
+        "en": "Message",
+        "de": "Nachricht"
+      },
+      "default": {
+        "en": "Thanks for always being there when I need you.",
+        "de": "Danke, dass du immer für mich da bist."
+      }
+    },
+    {
+      "key": "from",
+      "type": "text",
+      "label": {
+        "en": "From",
+        "de": "Von"
+      },
+      "default": {
+        "en": "Your favorite human",
+        "de": "Dein Lieblingsmensch"
+      }
+    }
+  ],
+  "document": {
+    "paper": {
+      "width": 384,
+      "height": null
+    },
+    "options": {
+      "margin": 12,
+      "feed": 2
+    },
+    "frame": {
+      "style": "rounded",
+      "thickness": 3,
+      "padding": 12
+    },
+    "elements": [
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "👔 ⭐",
+            "size": 52
+          }
+        ],
+        "align": "center"
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Happy Father's Day",
+            "font": "display",
+            "size": 33
+          }
+        ],
+        "align": "center",
+        "margin_top": 2
+      },
+      {
+        "type": "divider",
+        "style": "stars",
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "For {{ vars.name }}",
+            "font": "display",
+            "size": 34,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.message }}",
+            "font": "handwriting",
+            "size": 29,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.from }}",
+            "font": "elegant",
+            "size": 24,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      }
+    ]
+  },
+  "documents": {
+    "de": {
+      "paper": {
+        "width": 384,
+        "height": null
+      },
+      "options": {
+        "margin": 12,
+        "feed": 2
+      },
+      "frame": {
+        "style": "rounded",
+        "thickness": 3,
+        "padding": 12
+      },
+      "elements": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "👔 ⭐",
+              "size": 52
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Alles Gute zum Vatertag",
+              "font": "display",
+              "size": 33
+            }
+          ],
+          "align": "center",
+          "margin_top": 2
+        },
+        {
+          "type": "divider",
+          "style": "stars",
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Für {{ vars.name }}",
+              "font": "display",
+              "size": 34,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.message }}",
+              "font": "handwriting",
+              "size": 29,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.from }}",
+              "font": "elegant",
+              "size": 24,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        }
+      ]
+    }
+  }
+}

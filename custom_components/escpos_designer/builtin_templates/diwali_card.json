@@ -1,0 +1,230 @@
+{
+  "name": {
+    "en": "Diwali greeting card",
+    "de": "Diwali-Grußkarte"
+  },
+  "description": {
+    "en": "Wish someone a bright Diwali with a personal festival-of-lights note.",
+    "de": "Wünsche jemandem ein strahlendes Diwali-Fest der Lichter."
+  },
+  "category": "fun",
+  "tags": [
+    "diwali",
+    "festival-of-lights",
+    "india",
+    "festive",
+    "greeting"
+  ],
+  "variables": [
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Name",
+        "de": "Name"
+      },
+      "default": {
+        "en": "Alex",
+        "de": "Alex"
+      }
+    },
+    {
+      "key": "wish",
+      "type": "multiline",
+      "label": {
+        "en": "Wish",
+        "de": "Wunsch"
+      },
+      "default": {
+        "en": "May your home shine with light, laughter and good fortune.",
+        "de": "Möge dein Zuhause voller Licht, Lachen und Glück sein."
+      }
+    },
+    {
+      "key": "from",
+      "type": "text",
+      "label": {
+        "en": "From",
+        "de": "Von"
+      },
+      "default": {
+        "en": "Sam",
+        "de": "Sam"
+      }
+    }
+  ],
+  "document": {
+    "paper": {
+      "width": 384,
+      "height": null
+    },
+    "options": {
+      "margin": 12,
+      "feed": 2
+    },
+    "frame": {
+      "style": "stars",
+      "thickness": 3,
+      "padding": 12
+    },
+    "elements": [
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "🪔 ✨",
+            "size": 52
+          }
+        ],
+        "align": "center"
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Festival of lights",
+            "font": "display",
+            "size": 33
+          }
+        ],
+        "align": "center",
+        "margin_top": 2
+      },
+      {
+        "type": "divider",
+        "style": "stars",
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "For {{ vars.name }}",
+            "font": "script",
+            "size": 34,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.wish }}",
+            "font": "handwriting",
+            "size": 29,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.from }}",
+            "font": "elegant",
+            "size": 23,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      }
+    ]
+  },
+  "documents": {
+    "de": {
+      "paper": {
+        "width": 384,
+        "height": null
+      },
+      "options": {
+        "margin": 12,
+        "feed": 2
+      },
+      "frame": {
+        "style": "stars",
+        "thickness": 3,
+        "padding": 12
+      },
+      "elements": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "🪔 ✨",
+              "size": 52
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Fest der Lichter",
+              "font": "display",
+              "size": 33
+            }
+          ],
+          "align": "center",
+          "margin_top": 2
+        },
+        {
+          "type": "divider",
+          "style": "stars",
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Für {{ vars.name }}",
+              "font": "script",
+              "size": 34,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.wish }}",
+              "font": "handwriting",
+              "size": 29,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.from }}",
+              "font": "elegant",
+              "size": 23,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "name": {
+    "en": "Pet-sitter note",
+    "de": "Haustier-Betreuungszettel"
+  },
+  "description": {
+    "en": "Leave clear feeding and routine notes for a pet sitter.",
+    "de": "Hinterlasse der Betreuung klare Angaben zu Futter und Tagesablauf."
+  },
+  "category": "todo",
+  "tags": [
+    "pet",
+    "pet-sitter",
+    "care",
+    "haustier",
+    "betreuung"
+  ],
+  "variables": [
+    {
+      "key": "pet",
+      "type": "text",
+      "label": {
+        "en": "Pet's name",
+        "de": "Name des Haustiers"
+      },
+      "default": {
+        "en": "Milo",
+        "de": "Milo"
+      }
+    },
+    {
+      "key": "food",
+      "type": "text",
+      "label": {
+        "en": "Food and portions",
+        "de": "Futter und Portionen"
+      },
+      "default": {
+        "en": "One scoop, morning and evening",
+        "de": "Ein Messbecher morgens und abends"
+      }
+    },
+    {
+      "key": "routine",
+      "type": "multiline",
+      "label": {
+        "en": "Routine",
+        "de": "Tagesablauf"
+      },
+      "default": {
+        "en": "Fresh water, a short walk and lots of cuddles",
+        "de": "Frisches Wasser, eine kleine Runde und viele Streicheleinheiten"
+      }
+    },
+    {
+      "key": "contact",
+      "type": "text",
+      "label": {
+        "en": "Contact",
+        "de": "Kontakt"
+      },
+      "default": {
+        "en": "Call Sam if you need anything",
+        "de": "Bei Fragen Sam anrufen"
+      }
+    }
+  ],
+  "document": {
+    "paper": {
+      "width": 384,
+      "height": null
+    },
+    "options": {
+      "margin": 12,
+      "feed": 2
+    },
+    "frame": {
+      "style": "rounded",
+      "thickness": 3,
+      "padding": 12
+    },
+    "elements": [
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "🐾 🐕",
+            "size": 52
+          }
+        ],
+        "align": "center"
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Thanks for helping!",
+            "font": "display",
+            "size": 30
+          }
+        ],
+        "align": "center",
+        "margin_top": 2
+      },
+      {
+        "type": "divider",
+        "style": "stars",
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "For {{ vars.pet }}",
+            "font": "display",
+            "size": 34,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Food: {{ vars.food }}",
+            "font": "sans",
+            "size": 23,
+            "bold": false
+          }
+        ],
+        "align": "left",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Routine: {{ vars.routine }}",
+            "font": "handwriting",
+            "size": 26,
+            "bold": false
+          }
+        ],
+        "align": "left",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.contact }}",
+            "font": "elegant",
+            "size": 22,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      }
+    ]
+  },
+  "documents": {
+    "de": {
+      "paper": {
+        "width": 384,
+        "height": null
+      },
+      "options": {
+        "margin": 12,
+        "feed": 2
+      },
+      "frame": {
+        "style": "rounded",
+        "thickness": 3,
+        "padding": 12
+      },
+      "elements": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "🐾 🐕",
+              "size": 52
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Danke fürs Aufpassen!",
+              "font": "display",
+              "size": 30
+            }
+          ],
+          "align": "center",
+          "margin_top": 2
+        },
+        {
+          "type": "divider",
+          "style": "stars",
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Für {{ vars.pet }}",
+              "font": "display",
+              "size": 34,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Futter: {{ vars.food }}",
+              "font": "sans",
+              "size": 23,
+              "bold": false
+            }
+          ],
+          "align": "left",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Ablauf: {{ vars.routine }}",
+              "font": "handwriting",
+              "size": 26,
+              "bold": false
+            }
+          ],
+          "align": "left",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.contact }}",
+              "font": "elegant",
+              "size": 22,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        }
+      ]
+    }
+  }
+}

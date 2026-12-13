@@ -1,0 +1,230 @@
+{
+  "name": {
+    "en": "Retirement card",
+    "de": "Ruhestandskarte"
+  },
+  "description": {
+    "en": "Send someone off to retirement with a note about the adventure ahead.",
+    "de": "Verabschiede jemanden mit einem Gruß in den neuen Lebensabschnitt."
+  },
+  "category": "fun",
+  "tags": [
+    "retirement",
+    "farewell",
+    "ruhestand",
+    "new-chapter",
+    "card"
+  ],
+  "variables": [
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Name",
+        "de": "Name"
+      },
+      "default": {
+        "en": "Alex",
+        "de": "Alex"
+      }
+    },
+    {
+      "key": "adventure",
+      "type": "text",
+      "label": {
+        "en": "Next adventure",
+        "de": "Nächstes Abenteuer"
+      },
+      "default": {
+        "en": "slow mornings and long weekends",
+        "de": "ruhige Morgen und lange Wochenenden"
+      }
+    },
+    {
+      "key": "wish",
+      "type": "multiline",
+      "label": {
+        "en": "Wish",
+        "de": "Wunsch"
+      },
+      "default": {
+        "en": "You have earned every bit of this next chapter!",
+        "de": "Diesen neuen Lebensabschnitt hast du dir mehr als verdient!"
+      }
+    }
+  ],
+  "document": {
+    "paper": {
+      "width": 384,
+      "height": null
+    },
+    "options": {
+      "margin": 12,
+      "feed": 2
+    },
+    "frame": {
+      "style": "stars",
+      "thickness": 3,
+      "padding": 12
+    },
+    "elements": [
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "🌴 ☀️",
+            "size": 52
+          }
+        ],
+        "align": "center"
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "The next chapter",
+            "font": "display",
+            "size": 33
+          }
+        ],
+        "align": "center",
+        "margin_top": 2
+      },
+      {
+        "type": "divider",
+        "style": "wave",
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.name }}",
+            "font": "display",
+            "size": 36,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "More time for {{ vars.adventure }}",
+            "font": "script",
+            "size": 27,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.wish }}",
+            "font": "handwriting",
+            "size": 27,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      }
+    ]
+  },
+  "documents": {
+    "de": {
+      "paper": {
+        "width": 384,
+        "height": null
+      },
+      "options": {
+        "margin": 12,
+        "feed": 2
+      },
+      "frame": {
+        "style": "stars",
+        "thickness": 3,
+        "padding": 12
+      },
+      "elements": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "🌴 ☀️",
+              "size": 52
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Das nächste Kapitel",
+              "font": "display",
+              "size": 33
+            }
+          ],
+          "align": "center",
+          "margin_top": 2
+        },
+        {
+          "type": "divider",
+          "style": "wave",
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.name }}",
+              "font": "display",
+              "size": 36,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Mehr Zeit für {{ vars.adventure }}",
+              "font": "script",
+              "size": 27,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.wish }}",
+              "font": "handwriting",
+              "size": 27,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        }
+      ]
+    }
+  }
+}

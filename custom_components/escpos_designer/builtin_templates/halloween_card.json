@@ -1,0 +1,218 @@
+{
+  "name": {
+    "en": "Halloween card",
+    "de": "Halloween-Karte"
+  },
+  "description": {
+    "en": "A spooky little note for a Halloween treat bag or party guest.",
+    "de": "Ein schaurig-schöner Gruß für die Süßigkeitentüte oder Halloween-Party."
+  },
+  "category": "fun",
+  "tags": [
+    "halloween",
+    "autumn",
+    "spooky",
+    "kuerbis",
+    "party"
+  ],
+  "variables": [
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Name",
+        "de": "Name"
+      },
+      "default": {
+        "en": "Alex",
+        "de": "Alex"
+      }
+    },
+    {
+      "key": "message",
+      "type": "multiline",
+      "label": {
+        "en": "Spooky message",
+        "de": "Schauriger Gruß"
+      },
+      "default": {
+        "en": "Have a frightfully fun night!",
+        "de": "Ich wünsche dir eine herrlich schaurige Nacht!"
+      }
+    }
+  ],
+  "document": {
+    "paper": {
+      "width": 384,
+      "height": null
+    },
+    "options": {
+      "margin": 12,
+      "feed": 2
+    },
+    "frame": {
+      "style": "dashed",
+      "thickness": 3,
+      "padding": 12
+    },
+    "elements": [
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "🎃 👻",
+            "size": 52
+          }
+        ],
+        "align": "center"
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Happy Halloween",
+            "font": "display",
+            "size": 33
+          }
+        ],
+        "align": "center",
+        "margin_top": 2
+      },
+      {
+        "type": "divider",
+        "style": "zigzag",
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "For {{ vars.name }}",
+            "font": "display",
+            "size": 34,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.message }}",
+            "font": "handwriting",
+            "size": 30,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Trick or treat!",
+            "font": "elegant",
+            "size": 24,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      }
+    ]
+  },
+  "documents": {
+    "de": {
+      "paper": {
+        "width": 384,
+        "height": null
+      },
+      "options": {
+        "margin": 12,
+        "feed": 2
+      },
+      "frame": {
+        "style": "dashed",
+        "thickness": 3,
+        "padding": 12
+      },
+      "elements": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "🎃 👻",
+              "size": 52
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Schaurig schönes Halloween",
+              "font": "display",
+              "size": 33
+            }
+          ],
+          "align": "center",
+          "margin_top": 2
+        },
+        {
+          "type": "divider",
+          "style": "zigzag",
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Für {{ vars.name }}",
+              "font": "display",
+              "size": 34,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.message }}",
+              "font": "handwriting",
+              "size": 30,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Süßes oder Saures!",
+              "font": "elegant",
+              "size": 24,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        }
+      ]
+    }
+  }
+}

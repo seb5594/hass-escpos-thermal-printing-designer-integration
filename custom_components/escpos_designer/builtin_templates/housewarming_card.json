@@ -1,0 +1,230 @@
+{
+  "name": {
+    "en": "Housewarming card",
+    "de": "Einzugskarte"
+  },
+  "description": {
+    "en": "Congratulate someone on a new home with a warm welcome note.",
+    "de": "Begrüße Freunde oder Familie im neuen Zuhause."
+  },
+  "category": "fun",
+  "tags": [
+    "housewarming",
+    "new-home",
+    "moving",
+    "einzug",
+    "home"
+  ],
+  "variables": [
+    {
+      "key": "name",
+      "type": "text",
+      "label": {
+        "en": "Name",
+        "de": "Name"
+      },
+      "default": {
+        "en": "Alex & Jamie",
+        "de": "Alex & Jamie"
+      }
+    },
+    {
+      "key": "home",
+      "type": "text",
+      "label": {
+        "en": "New home",
+        "de": "Neues Zuhause"
+      },
+      "default": {
+        "en": "your new place",
+        "de": "euer neues Zuhause"
+      }
+    },
+    {
+      "key": "wish",
+      "type": "multiline",
+      "label": {
+        "en": "Wish",
+        "de": "Wunsch"
+      },
+      "default": {
+        "en": "May this home be full of good food, warm friends and happy days.",
+        "de": "Möge euer Zuhause voller gutem Essen, lieben Gästen und schöner Tage sein."
+      }
+    }
+  ],
+  "document": {
+    "paper": {
+      "width": 384,
+      "height": null
+    },
+    "options": {
+      "margin": 12,
+      "feed": 2
+    },
+    "frame": {
+      "style": "rounded",
+      "thickness": 3,
+      "padding": 12
+    },
+    "elements": [
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "🏡 🔑",
+            "size": 52
+          }
+        ],
+        "align": "center"
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Home sweet home",
+            "font": "display",
+            "size": 33
+          }
+        ],
+        "align": "center",
+        "margin_top": 2
+      },
+      {
+        "type": "divider",
+        "style": "stars",
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.name }}",
+            "font": "display",
+            "size": 34,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Welcome to {{ vars.home }}",
+            "font": "script",
+            "size": 27,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.wish }}",
+            "font": "handwriting",
+            "size": 26,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      }
+    ]
+  },
+  "documents": {
+    "de": {
+      "paper": {
+        "width": 384,
+        "height": null
+      },
+      "options": {
+        "margin": 12,
+        "feed": 2
+      },
+      "frame": {
+        "style": "rounded",
+        "thickness": 3,
+        "padding": 12
+      },
+      "elements": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "🏡 🔑",
+              "size": 52
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Zuhause ist es am schönsten",
+              "font": "display",
+              "size": 33
+            }
+          ],
+          "align": "center",
+          "margin_top": 2
+        },
+        {
+          "type": "divider",
+          "style": "stars",
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.name }}",
+              "font": "display",
+              "size": 34,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Willkommen in {{ vars.home }}",
+              "font": "script",
+              "size": 27,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.wish }}",
+              "font": "handwriting",
+              "size": 26,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "name": {
+    "en": "Welcome baby card",
+    "de": "Willkommen, Baby"
+  },
+  "description": {
+    "en": "Welcome a new baby with a keepsake card for the family.",
+    "de": "Begrüße ein neues Baby mit einer Karte für die ganze Familie."
+  },
+  "category": "fun",
+  "tags": [
+    "baby",
+    "new-baby",
+    "birth",
+    "geburt",
+    "family"
+  ],
+  "variables": [
+    {
+      "key": "baby",
+      "type": "text",
+      "label": {
+        "en": "Baby's name",
+        "de": "Name des Babys"
+      },
+      "default": {
+        "en": "Little one",
+        "de": "Kleines Wunder"
+      }
+    },
+    {
+      "key": "parents",
+      "type": "text",
+      "label": {
+        "en": "For the parents",
+        "de": "Für die Eltern"
+      },
+      "default": {
+        "en": "Alex & Jamie",
+        "de": "Alex & Jamie"
+      }
+    },
+    {
+      "key": "message",
+      "type": "multiline",
+      "label": {
+        "en": "Wish",
+        "de": "Wunsch"
+      },
+      "default": {
+        "en": "Wishing your family a world of love and gentle beginnings.",
+        "de": "Eurer Familie wünsche ich ganz viel Liebe und einen zauberhaften Start."
+      }
+    }
+  ],
+  "document": {
+    "paper": {
+      "width": 384,
+      "height": null
+    },
+    "options": {
+      "margin": 12,
+      "feed": 2
+    },
+    "frame": {
+      "style": "rounded",
+      "thickness": 3,
+      "padding": 12
+    },
+    "elements": [
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "🍼 🧸",
+            "size": 52
+          }
+        ],
+        "align": "center"
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "A little star is here",
+            "font": "display",
+            "size": 33
+          }
+        ],
+        "align": "center",
+        "margin_top": 2
+      },
+      {
+        "type": "divider",
+        "style": "stars",
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.baby }}",
+            "font": "script",
+            "size": 38,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "For {{ vars.parents }}",
+            "font": "elegant",
+            "size": 23,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.message }}",
+            "font": "handwriting",
+            "size": 27,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      }
+    ]
+  },
+  "documents": {
+    "de": {
+      "paper": {
+        "width": 384,
+        "height": null
+      },
+      "options": {
+        "margin": 12,
+        "feed": 2
+      },
+      "frame": {
+        "style": "rounded",
+        "thickness": 3,
+        "padding": 12
+      },
+      "elements": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "🍼 🧸",
+              "size": 52
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Ein kleiner Stern ist da",
+              "font": "display",
+              "size": 33
+            }
+          ],
+          "align": "center",
+          "margin_top": 2
+        },
+        {
+          "type": "divider",
+          "style": "stars",
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.baby }}",
+              "font": "script",
+              "size": 38,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Für {{ vars.parents }}",
+              "font": "elegant",
+              "size": 23,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.message }}",
+              "font": "handwriting",
+              "size": 27,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        }
+      ]
+    }
+  }
+}

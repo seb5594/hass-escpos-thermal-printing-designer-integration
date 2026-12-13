@@ -1,0 +1,230 @@
+{
+  "name": {
+    "en": "Wedding card",
+    "de": "Hochzeitskarte"
+  },
+  "description": {
+    "en": "Celebrate a wedding with a personal message for the happy couple.",
+    "de": "Feiere eine Hochzeit mit einem persönlichen Gruß an das Brautpaar."
+  },
+  "category": "fun",
+  "tags": [
+    "wedding",
+    "marriage",
+    "hochzeit",
+    "congratulations",
+    "card"
+  ],
+  "variables": [
+    {
+      "key": "couple",
+      "type": "text",
+      "label": {
+        "en": "Couple",
+        "de": "Brautpaar"
+      },
+      "default": {
+        "en": "Alex & Jamie",
+        "de": "Alex & Jamie"
+      }
+    },
+    {
+      "key": "date",
+      "type": "text",
+      "label": {
+        "en": "Wedding date",
+        "de": "Hochzeitsdatum"
+      },
+      "default": {
+        "en": "12 June 2027",
+        "de": "12. Juni 2027"
+      }
+    },
+    {
+      "key": "message",
+      "type": "multiline",
+      "label": {
+        "en": "Wish",
+        "de": "Wunsch"
+      },
+      "default": {
+        "en": "May your life together be full of laughter and kindness.",
+        "de": "Möge euer gemeinsamer Weg voller Lachen und schöner Momente sein."
+      }
+    }
+  ],
+  "document": {
+    "paper": {
+      "width": 384,
+      "height": null
+    },
+    "options": {
+      "margin": 12,
+      "feed": 2
+    },
+    "frame": {
+      "style": "hearts",
+      "thickness": 3,
+      "padding": 12
+    },
+    "elements": [
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "💍 ✨",
+            "size": 52
+          }
+        ],
+        "align": "center"
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "A lifetime of love",
+            "font": "display",
+            "size": 33
+          }
+        ],
+        "align": "center",
+        "margin_top": 2
+      },
+      {
+        "type": "divider",
+        "style": "hearts",
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.couple }}",
+            "font": "script",
+            "size": 38,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Celebrating {{ vars.date }}",
+            "font": "elegant",
+            "size": 23,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.message }}",
+            "font": "handwriting",
+            "size": 28,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      }
+    ]
+  },
+  "documents": {
+    "de": {
+      "paper": {
+        "width": 384,
+        "height": null
+      },
+      "options": {
+        "margin": 12,
+        "feed": 2
+      },
+      "frame": {
+        "style": "hearts",
+        "thickness": 3,
+        "padding": 12
+      },
+      "elements": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "💍 ✨",
+              "size": 52
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Ein Leben voller Liebe",
+              "font": "display",
+              "size": 33
+            }
+          ],
+          "align": "center",
+          "margin_top": 2
+        },
+        {
+          "type": "divider",
+          "style": "hearts",
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.couple }}",
+              "font": "script",
+              "size": 38,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Wir feiern am {{ vars.date }}",
+              "font": "elegant",
+              "size": 23,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.message }}",
+              "font": "handwriting",
+              "size": 28,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        }
+      ]
+    }
+  }
+}

@@ -4,6 +4,9 @@ Versions follow `YYYY.MM.DD[.BUILD]`: the first build of a day has no suffix.
 
 ## Unreleased
 
+- Added 21 English and German templates for seasonal celebrations, family milestones and practical moments, including Christmas, Eid, Diwali, a picnic checklist, a moving-box label and a pet-sitter note.
+- Scoped Renovate to this integration's npm, Home Assistant manifest, GitHub Actions and compatibility workflow dependencies; enabled lockfile maintenance and human-reviewed update pull requests.
+
 - Fixed the paper fields of the Design tab: width and height line up, and every printer gets a "For <printer>" button that sets the paper to its size.
 - Opening a design no longer starts at the bottom of the page when the gallery was scrolled down.
 

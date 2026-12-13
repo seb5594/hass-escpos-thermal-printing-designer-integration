@@ -1,0 +1,230 @@
+{
+  "name": {
+    "en": "Anniversary card",
+    "de": "Jubiläumskarte"
+  },
+  "description": {
+    "en": "Mark a special anniversary with a personal note for a couple.",
+    "de": "Feiere einen besonderen Jahrestag mit einem persönlichen Gruß."
+  },
+  "category": "love",
+  "tags": [
+    "anniversary",
+    "jubilaeum",
+    "couple",
+    "love",
+    "card"
+  ],
+  "variables": [
+    {
+      "key": "couple",
+      "type": "text",
+      "label": {
+        "en": "Couple",
+        "de": "Paar"
+      },
+      "default": {
+        "en": "Alex & Jamie",
+        "de": "Alex & Jamie"
+      }
+    },
+    {
+      "key": "years",
+      "type": "number",
+      "label": {
+        "en": "Years together",
+        "de": "Gemeinsame Jahre"
+      },
+      "default": {
+        "en": "10",
+        "de": "10"
+      }
+    },
+    {
+      "key": "message",
+      "type": "multiline",
+      "label": {
+        "en": "Message",
+        "de": "Nachricht"
+      },
+      "default": {
+        "en": "May every year bring a new reason to smile together.",
+        "de": "Möge jedes Jahr euch einen neuen Grund zum Lächeln schenken."
+      }
+    }
+  ],
+  "document": {
+    "paper": {
+      "width": 384,
+      "height": null
+    },
+    "options": {
+      "margin": 12,
+      "feed": 2
+    },
+    "frame": {
+      "style": "hearts",
+      "thickness": 3,
+      "padding": 12
+    },
+    "elements": [
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "🥂 ❤️",
+            "size": 52
+          }
+        ],
+        "align": "center"
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Still choosing you",
+            "font": "display",
+            "size": 33
+          }
+        ],
+        "align": "center",
+        "margin_top": 2
+      },
+      {
+        "type": "divider",
+        "style": "hearts",
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.couple }}",
+            "font": "script",
+            "size": 36,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.years }} years of love",
+            "font": "display",
+            "size": 30,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.message }}",
+            "font": "handwriting",
+            "size": 27,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      }
+    ]
+  },
+  "documents": {
+    "de": {
+      "paper": {
+        "width": 384,
+        "height": null
+      },
+      "options": {
+        "margin": 12,
+        "feed": 2
+      },
+      "frame": {
+        "style": "hearts",
+        "thickness": 3,
+        "padding": 12
+      },
+      "elements": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "🥂 ❤️",
+              "size": 52
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Immer wieder ihr zwei",
+              "font": "display",
+              "size": 33
+            }
+          ],
+          "align": "center",
+          "margin_top": 2
+        },
+        {
+          "type": "divider",
+          "style": "hearts",
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.couple }}",
+              "font": "script",
+              "size": 36,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.years }} Jahre voller Liebe",
+              "font": "display",
+              "size": 30,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.message }}",
+              "font": "handwriting",
+              "size": 27,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        }
+      ]
+    }
+  }
+}

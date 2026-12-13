@@ -1,0 +1,258 @@
+{
+  "name": {
+    "en": "Moving box label",
+    "de": "Umzugskarton-Etikett"
+  },
+  "description": {
+    "en": "Label each box with its room, contents and box number.",
+    "de": "Beschrifte jeden Karton mit Raum, Inhalt und Kartonnummer."
+  },
+  "category": "label",
+  "tags": [
+    "moving",
+    "box",
+    "label",
+    "umzug",
+    "karton"
+  ],
+  "variables": [
+    {
+      "key": "room",
+      "type": "text",
+      "label": {
+        "en": "Room",
+        "de": "Raum"
+      },
+      "default": {
+        "en": "Kitchen",
+        "de": "Küche"
+      }
+    },
+    {
+      "key": "contents",
+      "type": "text",
+      "label": {
+        "en": "Contents",
+        "de": "Inhalt"
+      },
+      "default": {
+        "en": "Mugs and plates",
+        "de": "Tassen und Teller"
+      }
+    },
+    {
+      "key": "box",
+      "type": "text",
+      "label": {
+        "en": "Box number",
+        "de": "Kartonnummer"
+      },
+      "default": {
+        "en": "1 of 4",
+        "de": "1 von 4"
+      }
+    }
+  ],
+  "document": {
+    "paper": {
+      "width": 400,
+      "height": 320
+    },
+    "options": {
+      "margin": 6,
+      "feed": 2
+    },
+    "frame": {
+      "style": "ticket",
+      "thickness": 3,
+      "padding": 12
+    },
+    "elements": [
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "📦",
+            "size": 38
+          }
+        ],
+        "align": "center"
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Moving day",
+            "font": "display",
+            "size": 30
+          }
+        ],
+        "align": "center",
+        "margin_top": 2
+      },
+      {
+        "type": "divider",
+        "style": "dashed",
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Room: {{ vars.room }}",
+            "font": "display",
+            "size": 37,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "{{ vars.contents }}",
+            "font": "sans",
+            "size": 25,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Box {{ vars.box }}",
+            "font": "elegant",
+            "size": 23,
+            "bold": false
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      },
+      {
+        "type": "text",
+        "runs": [
+          {
+            "text": "Handle with care",
+            "font": "sans",
+            "size": 18,
+            "bold": true
+          }
+        ],
+        "align": "center",
+        "line_spacing": 1.15,
+        "margin_top": 4
+      }
+    ]
+  },
+  "documents": {
+    "de": {
+      "paper": {
+        "width": 400,
+        "height": 320
+      },
+      "options": {
+        "margin": 6,
+        "feed": 2
+      },
+      "frame": {
+        "style": "ticket",
+        "thickness": 3,
+        "padding": 12
+      },
+      "elements": [
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "📦",
+              "size": 38
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Umzug",
+              "font": "display",
+              "size": 30
+            }
+          ],
+          "align": "center",
+          "margin_top": 2
+        },
+        {
+          "type": "divider",
+          "style": "dashed",
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Raum: {{ vars.room }}",
+              "font": "display",
+              "size": 37,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "{{ vars.contents }}",
+              "font": "sans",
+              "size": 25,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Karton {{ vars.box }}",
+              "font": "elegant",
+              "size": 23,
+              "bold": false
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        },
+        {
+          "type": "text",
+          "runs": [
+            {
+              "text": "Vorsicht beim Transport",
+              "font": "sans",
+              "size": 18,
+              "bold": true
+            }
+          ],
+          "align": "center",
+          "line_spacing": 1.15,
+          "margin_top": 4
+        }
+      ]
+    }
+  }
+}
