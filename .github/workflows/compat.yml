@@ -159,7 +159,7 @@ jobs:
           persist-credentials: false
       - uses: ./.engine/.actions/setup-python
         with:
-          packages: packaging==26.0 uv==0.13.9
+          packages: packaging==26.4 uv==0.13.16
       - name: Probe one month at a time
         id: probe
         env:
