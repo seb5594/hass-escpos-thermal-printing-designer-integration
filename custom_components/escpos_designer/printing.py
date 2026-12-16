@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from pathlib import Path
+from tempfile import NamedTemporaryFile
 from typing import TYPE_CHECKING, Any
 
 from homeassistant.exceptions import HomeAssistantError
@@ -16,6 +18,21 @@ if TYPE_CHECKING:
 
 PRINT_SERVICE = "print_image"
 MAX_COPIES = 10
+_LEGACY_IMAGE_ERROR = "File extension '' not allowed. Allowed:"
+
+
+def _write_print_file(png: bytes) -> Path:
+    """Write the already rendered PNG to a private, temporary file."""
+    path: Path | None = None
+    try:
+        with NamedTemporaryFile(suffix=".png", prefix="escpos-designer-", delete=False) as file:
+            path = Path(file.name)
+            file.write(png)
+        return path
+    except OSError:
+        if path is not None:
+            path.unlink(missing_ok=True)
+        raise
 
 
 async def async_print_design(
@@ -50,22 +67,39 @@ async def async_print_design(
             translation_placeholders={"error": output.template_errors[0]},
         )
 
-    image = output.to_data_uri()
     copies = max(1, min(copies, MAX_COPIES))
-    for _ in range(copies):
+    data = {
+        "device_id": targets,
+        "align": "center",
+        "dither": "none",
+        "cut": output.options["cut"],
+        "feed": output.options["feed"],
+    }
+
+    async def print_image(image: str) -> None:
         await hass.services.async_call(
-            PRINTER_DOMAIN,
-            PRINT_SERVICE,
-            {
-                "image": image,
-                "device_id": targets,
-                "align": "center",
-                "dither": "none",
-                "cut": output.options["cut"],
-                "feed": output.options["feed"],
-            },
-            blocking=True,
+            PRINTER_DOMAIN, PRINT_SERVICE, {**data, "image": image}, blocking=True
         )
+
+    inline_image = output.to_data_uri()
+    try:
+        await print_image(inline_image)
+    except HomeAssistantError as err:
+        # Legacy printer integrations reject data URIs as filenames before
+        # spooling. Never retry unrelated failures or a multi-device request,
+        # where some devices could already have printed.
+        if len(targets) != 1 or not str(err).startswith(_LEGACY_IMAGE_ERROR):
+            raise
+        path = await hass.async_add_executor_job(_write_print_file, output.to_png())
+        try:
+            for _ in range(copies):
+                await print_image(str(path))
+        finally:
+            await hass.async_add_executor_job(path.unlink, True)
+    else:
+        for _ in range(copies - 1):
+            await print_image(inline_image)
+
     return {
         "printers": targets,
         "copies": copies,
