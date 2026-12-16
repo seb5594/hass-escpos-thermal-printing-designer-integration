@@ -2,7 +2,9 @@
 
 Versions follow `YYYY.MM.DD[.BUILD]`: the first build of a day has no suffix.
 
-## Unreleased
+## 2026.12.16
+
+- Fall back to a temporary PNG when a single legacy ESC/POS printer rejects an inline image with the empty-extension error.
 
 - Added 21 English and German templates for seasonal celebrations, family milestones and practical moments, including Christmas, Eid, Diwali, a picnic checklist, a moving-box label and a pet-sitter note.
 - Scoped Renovate to this integration's npm, Home Assistant manifest, GitHub Actions and compatibility workflow dependencies; enabled lockfile maintenance and human-reviewed update pull requests.

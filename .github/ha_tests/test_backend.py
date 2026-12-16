@@ -5,6 +5,7 @@ from __future__ import annotations
 import base64
 import threading
 from io import BytesIO
+from pathlib import Path
 from unittest.mock import patch
 
 import pytest
@@ -370,6 +371,50 @@ class TestPrinting:
         assert (data["cut"], data["feed"], data["dither"]) == ("partial", 2, "none")
         sent = Image.open(BytesIO(base64.b64decode(data["image"].split(",", 1)[1])))
         assert sent.width == 384 and sent.mode == "1"
+
+    @pytest.mark.parametrize("file_fails", [False, True])
+    async def test_legacy_backend_falls_back_to_png(self, hass, client, printer, file_fails):
+        device, _calls = printer
+        inline_attempts = []
+        paths = []
+
+        async def print_image(service_call):
+            image = service_call.data["image"]
+            assert service_call.data["device_id"] == [device.id]
+            if image.startswith("data:"):
+                inline_attempts.append(image)
+                raise HomeAssistantError("File extension '' not allowed. Allowed: {'.png'}")
+            path = Path(image)
+            assert path.suffix == ".png"
+            png = await hass.async_add_executor_job(path.read_bytes)
+            assert png == base64.b64decode(inline_attempts[0].split(",", 1)[1])
+            paths.append(path)
+            if file_fails:
+                raise HomeAssistantError("Printer is offline")
+
+        hass.services.async_register("escpos_printer", "print_image", print_image)
+        response = await call(client, "print", document=TEXT_DESIGN, printer=device.id, copies=2)
+
+        assert response["success"] is not file_fails
+        assert len(inline_attempts) == 1
+        assert len(paths) == (1 if file_fails else 2)
+        assert len(set(paths)) == 1
+        assert not await hass.async_add_executor_job(paths[0].exists)
+
+    async def test_unrelated_print_error_is_not_retried(self, hass, client, printer):
+        device, _calls = printer
+        calls = []
+
+        async def print_image(service_call):
+            calls.append(service_call.data["image"])
+            raise HomeAssistantError("Printer is offline")
+
+        hass.services.async_register("escpos_printer", "print_image", print_image)
+        response = await call(client, "print", document=TEXT_DESIGN, printer=device.id, copies=2)
+
+        assert not response["success"]
+        assert len(calls) == 1
+        assert calls[0].startswith("data:image/png;base64,")
 
     async def test_single_printer_is_used_automatically(self, client, printer):
         _device, calls = printer
