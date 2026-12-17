@@ -33,7 +33,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
-          python-version: '3.12'
+          python-version: '3.15'
       - run: python scripts/build_demo.py
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
