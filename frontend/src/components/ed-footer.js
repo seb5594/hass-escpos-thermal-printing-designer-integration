@@ -3,11 +3,11 @@ import "@material/web/button/outlined-button.js";
 import { layoutStyles, themeTokens } from "../theme.js";
 
 export const LINKS = {
+  projects: "https://github.com/seb5594/Home-Assistant-Hub",
+  support: "https://PayPal.me/seb5594",
   repository: "https://github.com/seb5594/hass-escpos-thermal-printing-designer-integration",
-  integrations: "https://github.com/seb5594/Home-Assistant-Integrations",
-  apps: "https://github.com/seb5594/Home-Assistant-Apps",
-  support: "https://paypal.me/seb5594",
-};
+  author: "https://github.com/seb5594",
+}
 
 /** Credit line, three link buttons and the installed version. */
 export class EdFooter extends LitElement {
@@ -46,6 +46,11 @@ export class EdFooter extends LitElement {
         justify-content: center;
         gap: 8px;
       }
+      /* Shared Home Assistant web UI footer standard. */
+      .app-footer-attribution { display:flex; flex-wrap:wrap; justify-content:center; gap:8px 12px; }
+      .app-footer-attribution .credit { display:inline-block; }
+      .app-footer-actions { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
+      @media (max-width:560px) { .app-footer-actions, .app-footer-attribution { flex-direction:column; align-items:stretch; } }
       .version {
         color: var(--ed-text-muted);
         font-size: 0.75rem;
@@ -56,21 +61,19 @@ export class EdFooter extends LitElement {
   render() {
     const { t } = this;
     return html`<footer>
-      <a class="credit" href=${LINKS.repository} target="_blank" rel="noopener noreferrer"
-        >${t("footer.credit")}<br />${t("footer.made_with")}</a
-      >
-      <div class="links">
-        <md-outlined-button href=${LINKS.integrations} target="_blank" rel="noopener noreferrer"
-          >${t("footer.integrations")}</md-outlined-button
-        >
-        <md-outlined-button href=${LINKS.apps} target="_blank" rel="noopener noreferrer"
-          >${t("footer.apps")}</md-outlined-button
+      ${this.version ? html`<div class="version">${t("footer.version")} ${this.version}</div>` : ""}
+      <div class="links app-footer-actions">
+        <md-outlined-button href=${LINKS.projects} target="_blank" rel="noopener noreferrer"
+          >Take a look at my other Home Assistant Projects!</md-outlined-button
         >
         <md-outlined-button href=${LINKS.support} target="_blank" rel="noopener noreferrer"
-          >${t("footer.support")}</md-outlined-button
+          >☕ Support my work 🍺</md-outlined-button
         >
       </div>
-      ${this.version ? html`<div class="version">${t("footer.version")} ${this.version}</div>` : ""}
+      <div class="app-footer-attribution">
+        <a class="credit" href=${LINKS.repository} target="_blank" rel="noopener noreferrer">Application developed by seb5594 (Sebastian Schmidt)</a>
+        <a class="credit" href=${LINKS.author} target="_blank" rel="noopener noreferrer">Made with ❤️‍🔥 in Germany 🇩🇪</a>
+      </div>
     </footer>`;
   }
 }
